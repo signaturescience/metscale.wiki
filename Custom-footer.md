@@ -1,1 +1,0 @@
-Latest update (user) and time stamp
