@@ -1,1 +1,1 @@
-Test for the metagenomics custom footer
+Latest update (user) and time stamp
