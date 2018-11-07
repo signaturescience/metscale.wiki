@@ -1,4 +1,4 @@
-# Offline Setup
+# Online Setup
 
 The following steps will assure you can properly execute the metagenomics pipeline in an air-gapped system. It is assumed that you have completed the install, including a pull of the latest version from the git (git clone https://github.com/signaturescience/metagenomics.git or git pull origin master) and have activated your (dahak) environment.
 
