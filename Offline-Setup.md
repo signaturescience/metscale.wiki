@@ -11,11 +11,11 @@ All the online files and dependencies for each workflow can be downloaded indepe
 
 
 ### workflow_setup_options:
-    >test_files        |download default test files  
-    >read_filtering    |downloads adapter reads, containers, and creates singularity images  
-    >assembly    |downloads containers, and creates singularity images  
-    >comparison    |downloads containers, and creates singularity images  
+    >test_files            |download default test files  
+    >read_filtering        |downloads adapter reads, containers, and creates singularity images  
+    >assembly              |downloads containers, and creates singularity images  
+    >comparison            |downloads containers, and creates singularity images  
     >tax_classification    |downloads containers, and creates singularity image  
-    >all    |downloads files and images for all the workflow setups  
+    >all                   |downloads files and images for all the workflow setups  
 
 Once you have successfully finished the offline set up, you are ready to proceed into an air-gapped system to run the workflows. 
