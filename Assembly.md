@@ -1,4 +1,4 @@
-# Read Filtering
+# Assembly
 
 ## Workflow overview
 * text here
