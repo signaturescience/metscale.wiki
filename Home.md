@@ -18,4 +18,4 @@ The architecture of these metagenomics workflows utilize snakemake to execute co
 
 We encourage that you report issues as you work through the installation, setup, and workflows as described in this documentation. We will try to respond to these as soon as we can! Enjoy! 
  
-<sup>1</sup> These are a 10% subset of complete Shakya data set: Shakya, M., C. Quince, J. H. Campbell, Z. K. Yang, C. W. Schadt and M. Podar (2013). "Comparative metagenomic and rRNA microbial diversity characterization using archaeal and bacterial synthetic communities." Environ Microbiol 15(6): 1882-1899.
+<sup>1</sup> These data sets represent a 10% subset of complete Shakya SRR606249 paired end reads: Shakya, M., C. Quince, J. H. Campbell, Z. K. Yang, C. W. Schadt and M. Podar (2013). "Comparative metagenomic and rRNA microbial diversity characterization using archaeal and bacterial synthetic communities." Environ Microbiol 15(6): 1882-1899.
