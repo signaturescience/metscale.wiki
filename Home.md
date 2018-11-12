@@ -16,5 +16,8 @@ The integration of snakemake allows for a user friendly implementation of multip
 
 Other info to include: 
 * Size requirements?
+
+This has been tested with the Shakya (subset 10) datasets paired end .fq.gz files with the adapter file. etc... in progress
+
 * Benchmark data?
  
