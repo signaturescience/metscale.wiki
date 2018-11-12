@@ -35,29 +35,29 @@ The config file is the glue that holds this pipeline together. Below is an examp
 >    },  
 >  
 >    "read_filtering" : {  
-``>        "read_patterns" : {  ``
-``>            "pre_trimming_pattern"  : "{sample}_{direction}_reads.fq.gz",  ``
-``>            "post_trimming_pattern" : "{sample}_{direction}.trim{qual}.fq.gz",  ``
-``>        },  ``
-``>        "direction_labels" : {  ``
-``>            "forward" : "1",  ``
-``>            "reverse" : "2"  ``
-``>        },  ``
-``>        "quality_assessment" : {  ``
-``>            "fastqc_suffix": "fastqc",  ``
-``>        },  ``
-``>        "quality_trimming" : {  ``
-``>            "trim_suffix" : "se"  ``
-``>        },  ``
-``>        "interleaving" : {  ``
-``>            "interleave_suffix" : "pe"  ``
-``>        },  ``
-``>        "adapter_file" : {  ``
-``>            "name" : "TruSeq2-PE.fa",  ``
-``>        }  ``
-``>    }  ``
-``>}  ``
-``>  ``
+>        "read_patterns" : {  
+>            "pre_trimming_pattern"  : "{sample}_{direction}_reads.fq.gz",  
+>            "post_trimming_pattern" : "{sample}_{direction}.trim{qual}.fq.gz",  
+>        },  ``
+>        "direction_labels" : {  
+>            "forward" : "1",  
+>            "reverse" : "2"  
+>        },  
+>        "quality_assessment" : {  
+>            "fastqc_suffix": "fastqc",  
+>        },  
+>        "quality_trimming" : {  
+>            "trim_suffix" : "se"  
+>        },  
+>        "interleaving" : {  
+>            "interleave_suffix" : "pe"  
+>        },  
+>        "adapter_file" : {  
+>            "name" : "TruSeq2-PE.fa",  
+>        }  
+>    }  
+>}  
+>  
 
 ## Execution
 * rules to select 
