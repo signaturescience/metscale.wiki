@@ -13,4 +13,4 @@ The setup is essential for successful execute the metagenomics pipeline in an ai
     >tax_classification    |downloads bio-containers, and creates singularity image  
     >all                   |downloads all files, bio-containers, and creates images for all the workflows 
 
-Once you have successfully finished the offline set up, you have all the fines and images needed to proceed executing each workflow in an air-gapped system. (Quick Check: To proceed to the Read Filtering workflow, you should have executed the this command with the _test_files_and the _read_filtering_ flags, or the _all_ flag).
+Once you have successfully finished the offline set up, you have all the fines and images needed to proceed executing each workflow in an air-gapped system. (Quick Check: To proceed to the **Read Filtering** workflow, you should have executed the this command with the _test_files_and the _read_filtering_ flags, or the _all_ flag).
