@@ -10,7 +10,7 @@ The architecture of these metagenomics workflows utilize snakemake to execute co
 * SRR606249_subset10_2_reads_fastqc.zip (reverse PE illumina reads)<sup>1</sup>
 * TruSeq2-PE.fa (the adapter file)
 
-## Workflows That have been tested in an air-gapped system: 
+## Workflows that have been tested in an air-gapped system: 
 * Read Filtering  
 * Metagenome Assembly (referred to as Assembly) 
 * Multi-Sample Comparisons (referred to as Comparison) 
