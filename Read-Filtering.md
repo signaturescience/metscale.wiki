@@ -18,46 +18,46 @@ The config file is the glue that holds this pipeline together. Below is an examp
 
 ### Copy and Paste the following config file and save as my_custom_readfiltering_config.json:  
 
-`>{  `
-`>    "files" : {  `
-`>        "SRR606249_subset10_1_reads.fq.gz",  `
-`>        "SRR606249_subset10_2_reads.fq.gz"  `
-`>    },  `
-`>  `
-`>    "workflows" : {  `
-`>        "read_filtering_pretrim_workflow" : {  `
-`>            "sample"    : ["SRR606249_subset10"],  `
-`>        },  `
-`>        "read_filtering_posttrim_workflow" : {  `
-`>            "sample"    : ["SRR606249_subset10"],  `
-`>            "qual"    : ["2","30"]  `
-`>        },  `
-`>    },  `
-`>  `
-`>    "read_filtering" : {  `
-`>        "read_patterns" : {  `
-`>            "pre_trimming_pattern"  : "{sample}_{direction}_reads.fq.gz",  `
-`>            "post_trimming_pattern" : "{sample}_{direction}.trim{qual}.fq.gz",  `
-`>        },  `
-`>        "direction_labels" : {  `
-`>            "forward" : "1",  `
-`>            "reverse" : "2"  `
-`>        },  `
-`>        "quality_assessment" : {  `
-`>            "fastqc_suffix": "fastqc",  `
-`>        },  `
-`>        "quality_trimming" : {  `
-`>            "trim_suffix" : "se"  `
-`>        },  `
-`>        "interleaving" : {  `
-`>            "interleave_suffix" : "pe"  `
-`>        },  `
-`>        "adapter_file" : {  `
-`>            "name" : "TruSeq2-PE.fa",  `
-`>        }  `
-`>    }  `
-`>}  `
-`>  `
+>{  
+    >"files" : {  
+        >"SRR606249_subset10_1_reads.fq.gz",  
+        >"SRR606249_subset10_2_reads.fq.gz"  
+    >},  
+>  
+>    "workflows" : {  
+>        "read_filtering_pretrim_workflow" : {  
+>            "sample"    : ["SRR606249_subset10"],  
+>        },  ``
+>        "read_filtering_posttrim_workflow" : {  
+>            "sample"    : ["SRR606249_subset10"],  
+>            "qual"    : ["2","30"]  
+>        },  
+>    },  
+>  
+>    "read_filtering" : {  
+``>        "read_patterns" : {  ``
+``>            "pre_trimming_pattern"  : "{sample}_{direction}_reads.fq.gz",  ``
+``>            "post_trimming_pattern" : "{sample}_{direction}.trim{qual}.fq.gz",  ``
+``>        },  ``
+``>        "direction_labels" : {  ``
+``>            "forward" : "1",  ``
+``>            "reverse" : "2"  ``
+``>        },  ``
+``>        "quality_assessment" : {  ``
+``>            "fastqc_suffix": "fastqc",  ``
+``>        },  ``
+``>        "quality_trimming" : {  ``
+``>            "trim_suffix" : "se"  ``
+``>        },  ``
+``>        "interleaving" : {  ``
+``>            "interleave_suffix" : "pe"  ``
+``>        },  ``
+``>        "adapter_file" : {  ``
+``>            "name" : "TruSeq2-PE.fa",  ``
+``>        }  ``
+``>    }  ``
+``>}  ``
+``>  ``
 
 ## Execution
 * rules to select 
