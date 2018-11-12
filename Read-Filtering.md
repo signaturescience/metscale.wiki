@@ -19,9 +19,9 @@ The config file is the glue that holds this pipeline together. Below is an examp
 
 ### Copy and Paste the following config file and save as my_custom_readfiltering_config.json:
 >{  
->    "files" : {  
->        "SRR606249_subset10_1_reads.fq.gz",  
->        "SRR606249_subset10_2_reads.fq.gz"  
+    <p>"files" : {  
+        <p>"SRR606249_subset10_1_reads.fq.gz",  
+        <p>"SRR606249_subset10_2_reads.fq.gz"  
 >    },  
 >  
 >    "workflows" : {  
