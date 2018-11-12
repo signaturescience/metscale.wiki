@@ -6,8 +6,8 @@ Welcome to the metagenomics wiki. This documentation describes the updated featu
 The architecture of these metagenomics workflows utilize snakemake to execute containerized tool(s) for each analysis. The workflows described in this documentation have been updated and tested with the a paired end, FASTQ, subset data set from Shakya et al. 2013 <sup>1</sup> and it's associated adapter file. These same files are  in each of the documentation on each of the workflow pages. We highly encourage that you first run through the workflows with the data sets (listed below) and parameters as specified in each of the workflow pages. The use of other files and parameters is encouraged, but has not been tested yet my developers. 
 
 ## Data sets downloaded in the Online Setup:
-* SRR606249_subset10_1_reads_fastqc.zip (forward PE illumina reads) **
-* SRR606249_subset10_2_reads_fastqc.zip (reverse PE illumina reads) **
+* SRR606249_subset10_1_reads_fastqc.zip (forward PE illumina reads)<sub>1</sub>
+* SRR606249_subset10_2_reads_fastqc.zip (reverse PE illumina reads)<sub>1</sub>
 * TruSeq2-PE.fa (the adapter file)
 
 ## Workflows That have been tested in an air-gapped system: 
