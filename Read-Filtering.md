@@ -29,7 +29,7 @@ The config file is the glue that holds this pipeline together. Below is an examp
 >        },  
 >        "read_filtering_posttrim_workflow" : {  
 >            "sample"    : ["SRR606249_subset10"],  
->            "qual"   : ["2","30"]  
+>            "qual"    : ["2","30"]  
 >        },  
 >    },  
 >  
