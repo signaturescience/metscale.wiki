@@ -1,23 +1,19 @@
 
-# Welcome -VERY ROUGH DRAFT  
+# Welcome  
 
-Welcome to the metagenomics wiki. This documentation describes the updated features that have been incorporated which allows offline execution of the metagenomics workflows. There are some new procedures to follow that will allow you to successfully execute the biocontainers and snakemake capabilities offline in Debian based systems. After the initial install and pull from the metagenomics git (see old documentaiton? ), you are ready to begin.  
+Welcome to the metagenomics wiki. This documentation describes the updated features that have been incorporated to the metagenomics workflow. New additions include the execution of workflows via snakemake offline and the ability to run on a CentOS based system. To do this, you will first need to complete the initial install to create and activate your dahak environment (SEE: Install). Then, you must run the online setup which will download all the files, databases, and biocontainers needed to run through the workflows in an air-gapped system. (SEE: Online Setup documentation). Lastly, you will need to follow the documentation for each workflow pages in this wiki to properly create a configure file(s) to which specifies your data, parameters, and rules to run offline. This config file and how to create it for your needs is further described in the following workflow documentation. It is important to note that Without properly creating a config file for each workflow, snakemake will look to the "online" default config files and crash. 
 
-Prior to running in an air-gapped system, you must run the Online Setup. This will download all the files, databases, and biocontainers needed to run through the workflows. Once this is complete you are ready to begin working in your airgapped system.  (SEE Online Setup documentation)  
+The architecture of these metagenomics workflows utilize snakemake to execute containerized tool(s) for each analysis. The workflows described in this documentation have been updated and tested with the a paired end, FASTQ, subset data set from Shakya et al. 2013 <sup>1 and it's associated adapter file. These same files are  in each of the documentation on each of the workflow pages. We highly encourage that you first run through the workflows with the data sets (listed below) and parameters as specified in each of the workflow pages. The use of other files and parameters is encouraged, but has not been tested yet my developers. 
 
-The architecture of this metagenomics workflow utilizes snakemake to execute containerized tool(s) that conduct the following analysis categories, which from here on out are referred to as workflows:  
+### Data sets downloaded in the Online Setup:
+* SRR606249_subset10_1_reads_fastqc.zip (forward PE illumina reads) **
+* SRR606249_subset10_2_reads_fastqc.zip (reverse PE illumina reads) **
+* TruSeq2-PE.fa (the adapter file)
+
+### Workflows That have been tested in an air-gapped system: 
 * Read Filtering  
-* Metagenome Assembly, Alignment, and Variant Calling  
-* Multi-Sample Comparisons
-* Taxonomic Classification
-
-The integration of snakemake allows for a user friendly implementation of multiple analysis tools for every workflow. To successfully execute each of the different workflows, you must first create a custom config file, which specifies your data, parameters, and rules to run in an air-gapped system. This config file and how to create it for your needs is further described in the following workflow documentation. It is important to note that Without properly creating a config file for each workflow, snakemake will look to the "online" default config files and crash. 
-
-
-Other info to include: 
-* Size requirements?
-
-This has been tested with the Shakya (subset 10) datasets paired end .fq.gz files with the adapter file. etc... in progress
-
-* Benchmark data?
+* Metagenome Assembly (referred to as Assembly) 
+* Multi-Sample Comparisons (referred to as Comparison) 
+* Taxonomic Classification (finalization of this workflow is in progress)
  
+<sup>1 These are a 10% subset of complete Shakya data set: Shakya, M., C. Quince, J. H. Campbell, Z. K. Yang, C. W. Schadt and M. Podar (2013). "Comparative metagenomic and rRNA microbial diversity characterization using archaeal and bacterial synthetic communities." Environ Microbiol 15(6): 1882-1899.
