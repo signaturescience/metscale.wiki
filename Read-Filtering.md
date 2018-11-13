@@ -1,8 +1,8 @@
 # Read Filtering
 
-## Before You Begin: 
+## Workflow Overview 
 
-### Workflow Overview
+### Before You Begin:
 This workflow performs read filtering, adapter trimming, and quality assessment of paired end Illumina reads. This workflow has been tested to run offline in an air-gapped system. To successfully replicate this, it is assumed that you first ran through the Installation and Online Setup pages of this documentation. You should now have your _metag_ environment activated. If you ran the Online setup with the _test_files_ and read_filtering_ flags, then you should have the following items in your directories: 
 
 In the _workflow/_ directory:  
