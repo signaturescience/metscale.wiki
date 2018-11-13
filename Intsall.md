@@ -5,6 +5,7 @@ The metagenomics workflows require the following software to be installed:
 * Python 3
 * Conda
 * Snakemake
+* OSF client
 
 The following instructions will help you get started installing and running the software above.
 
@@ -37,3 +38,53 @@ To install python with Aptitude:
 > $sudo apt-get -y install python-pip python-dev
 >
 
+## Conda
+Once Python is installed, you can install the latest version of Miniconda using the following commands: 
+
+> $wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh  
+>
+To check that you have installed conda and which version, use:
+> $which conda  
+>
+> $ conda --version  
+>
+> $python --version  
+>
+
+Now you need to add the required conda channels:
+> $conda update  
+>  
+> $ conda config --add channels r  
+>  
+> $ conda config --add channels defaults  
+>  
+> $ conda config --add channels conda-forge  
+>  
+> $ conda config --add channels bioconda  
+>  
+
+## Create Conda Environment 
+Now that you have conda installed, you can create an environment for your metagenomics work called _metag _: 
+> $ conda create --name metag
+>  
+
+You can activate and deactivate this environment by the following commands. The can be executed from any directory. It is important to make sure that you have activated the _metag_ environment every time you start a new session in this metagenomics workflow. For now practice turning it on and off, but make sure you re-activate the metag environmnet before you proceed with this documentation: 
+
+To activate: 
+> $soure activate metag  
+To de-activate:  
+> $source deactivate metag  
+>  
+
+## Snakemake
+To install snakemake, use the following command: 
+> $pip install snakemake  
+>  
+
+## Open Science Framework
+The final installation is the Open Science Framework CLI client:
+> $pip install --user osfclient  
+>  
+
+Now that you have completed all of the installs, you are not ready to proceed to the **Online Setup**  
