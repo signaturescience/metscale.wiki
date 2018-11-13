@@ -6,7 +6,8 @@ The setup is essential for successful execute the metagenomics pipeline in an ai
 > $python download_offline_files.py --workflow {workflow_setup_options}
 
 ### workflow_setup_options:
-> test_files            |downloads the Shakya subset 10 data sets
+> test_files            |downloads the Shakya subset 10 data sets  
+>
 > read_filtering        |downloads the adapter file, bio-containers, and creates singularity images  
 > assembly              |downloads bio-containers, and creates singularity images
 > comparison            |downloads bio-containers, and creates singularity images  
