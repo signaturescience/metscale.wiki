@@ -19,5 +19,5 @@ Once you have successfully finished the offline set up, you have all the fines a
 
 ### Quick Check Before Proceeding: 
 
-To proceed to the **Read Filtering** workflow, you should have executed the set up with the _test_files_ **_then_** the _read_filtering_ flags, **_OR_** the _all_ flag. **IMPORTANT:** If you selected to run the first option (_test_files_ then _read_filtering_), you will have to re-run the online setup with the _assembly_ flag before proceeding to the assembly workflow, then again with the _comparison_ flag before proceeding to the comparison workflow.
+To proceed to the **Read Filtering** workflow, you should have executed the set up with the _test_files_ **_then_** the _read_filtering_ flags, **OR** the _all_ flag. **IMPORTANT:** If you selected to run the first option (_test_files_ then _read_filtering_), you will have to re-run the online setup with the _assembly_ flag before proceeding to the assembly workflow, then again with the _comparison_ flag before proceeding to the comparison workflow.
 
