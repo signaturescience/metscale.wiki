@@ -13,11 +13,17 @@ There are two versions that you can install for singularity. The latest version 
 
 > wget 
 https://github.com/singularityware/singularity/releases/download/2.4.6/singularity-2.4.6.tar.gz  
-> tar xvf singularity-2.4.6.tar.gz  
+
+> tar xvf singularity-2.4.6.tar.gz 
+ 
 > cd singularity-2.4.6  
+
 > ./configure --prefix=/usr/local  
+
 > make  
+
 > sudo make install  
+
 
 To check that singularity is in stalled check the version by running this command: 
 
