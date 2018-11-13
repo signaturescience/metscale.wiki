@@ -47,7 +47,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
 To check that you have installed conda and which version, use:
 > $which conda  
 >
-> $ conda --version  
+> $conda --version  
 >
 > $python --version  
 >
@@ -55,13 +55,13 @@ To check that you have installed conda and which version, use:
 Now you need to add the required conda channels:
 > $conda update  
 >  
-> $ conda config --add channels r  
+> $conda config --add channels r  
 >  
-> $ conda config --add channels defaults  
+> $conda config --add channels defaults  
 >  
-> $ conda config --add channels conda-forge  
+> $conda config --add channels conda-forge  
 >  
-> $ conda config --add channels bioconda  
+> $conda config --add channels bioconda  
 >  
 
 ## Create Conda Environment 
@@ -73,6 +73,8 @@ You can activate and deactivate this environment by the following commands. The 
 
 To activate: 
 > $soure activate metag  
+>
+  
 To de-activate:  
 > $source deactivate metag  
 >  
