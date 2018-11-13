@@ -24,11 +24,13 @@ If you are missing any of these files, you should re run appropriate  online set
 The config file is the glue that holds this pipeline together. Below is an example config file for you to copy and paste and save as a .json file in the _workflow/config/_ directory.  
 Copy and Paste the following config file and save as my_custom_readfiltering_config.json:  
 
-{  
+{ 
+   
     "files" : {  
         "SRR606249_subset10_1_reads.fq.gz",  
         "SRR606249_subset10_2_reads.fq.gz"  
     },  
+  
     "workflows" : {  
         "read_filtering_pretrim_workflow" : {  
             "sample"    : ["SRR606249_subset10"],  
