@@ -18,4 +18,6 @@ The architecture of these metagenomics workflows utilizes snakemake to execute c
 * Multi-Sample Comparisons (see [Comparison](https://github.com/signaturescience/metagenomics/wiki/5.-Comparison))
 * Taxonomic Classification (finalization of this workflow is in progress)
 
+![](https://github.com/signaturescience/metagenomics/blob/master/workflows/Overview_Flowchart.png)
+
 We encourage you to report [issues](https://github.com/signaturescience/metagenomics/issues) as you work through the installation, setup, and workflows as described in this documentation. This is valuable feedback for our developers to receive, and we will respond to issues as soon as we can! Enjoy! 
