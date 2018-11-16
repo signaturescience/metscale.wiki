@@ -10,6 +10,8 @@ The architecture of these metagenomics workflows utilizes snakemake to execute c
 * SRR606249_subset10_2_reads_fastqc.zip (reverse PE illumina reads)<sup>1</sup>
 * TruSeq2-PE.fa (the adapter file)
 
+<sup>1</sup> These data sets represent a 10% subset of complete Shakya SRR606249 paired end reads: Shakya, M., C. Quince, J. H. Campbell, Z. K. Yang, C. W. Schadt and M. Podar (2013). "Comparative metagenomic and rRNA microbial diversity characterization using archaeal and bacterial synthetic communities." Environ Microbiol 15(6): 1882-1899.
+
 ## Workflows Tested in an Air-Gapped System: 
 * Read Filtering and Quality Trimming (SEE: **Read Filtering**)
 * Metagenome Assembly (SEE: **Assembly**)
@@ -17,5 +19,3 @@ The architecture of these metagenomics workflows utilizes snakemake to execute c
 * Taxonomic Classification (finalization of this workflow is in progress)
 
 We encourage you to report [issues](https://github.com/signaturescience/metagenomics/issues) as you work through the installation, setup, and workflows as described in this documentation. This is valuable feedback for our developers to receive, and we will respond to issues as soon as we can! Enjoy! 
- 
-<sup>1</sup> These data sets represent a 10% subset of complete Shakya SRR606249 paired end reads: Shakya, M., C. Quince, J. H. Campbell, Z. K. Yang, C. W. Schadt and M. Podar (2013). "Comparative metagenomic and rRNA microbial diversity characterization using archaeal and bacterial synthetic communities." Environ Microbiol 15(6): 1882-1899.
