@@ -6,9 +6,9 @@ Welcome to the metagenomics wiki! This documentation describes the updated featu
 The architecture of these metagenomics workflows utilizes snakemake to execute containerized tool(s) for each analysis. The workflows described in this documentation have been updated and tested with the a set of paired-end (FASTQ) reads from a subset of data described in Shakya et al. 2013<sup>1</sup> and its associated adapter file. These files are used as an example to run through each workflow as described in the following pages of wiki documentation. We highly encourage that you first run through the workflows with the datasets (listed below) and parameters as specified in each of the workflow pages. The use of other files and parameters is encouraged, but has not been fully tested yet by developers. 
 
 ## Datasets Downloaded in the [Offline Setup](https://github.com/signaturescience/metagenomics/wiki/2.-Offline-Setup):
-* SRR606249_subset10_1_reads_fastqc.zip (forward PE illumina reads)<sup>1</sup>
-* SRR606249_subset10_2_reads_fastqc.zip (reverse PE illumina reads)<sup>1</sup>
-* TruSeq2-PE.fa (the adapter file)
+* ```SRR606249_subset10_1_reads_fastqc.zip``` (forward PE illumina reads)<sup>1</sup>
+* ```SRR606249_subset10_2_reads_fastqc.zip``` (reverse PE illumina reads)<sup>1</sup>
+* ```TruSeq2-PE.fa``` (the adapter file)
 
 <sup>1</sup> These data sets represent a 10% subset of complete Shakya SRR606249 paired end reads: Shakya, M., C. Quince, J. H. Campbell, Z. K. Yang, C. W. Schadt and M. Podar (2013). "Comparative metagenomic and rRNA microbial diversity characterization using archaeal and bacterial synthetic communities." Environ Microbiol 15(6): 1882-1899.
 
