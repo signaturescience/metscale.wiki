@@ -16,7 +16,7 @@ The architecture of these metagenomics workflows utilizes snakemake to execute c
 * Read Filtering and Quality Trimming (see [Read Filtering](https://github.com/signaturescience/metagenomics/wiki/3.-Read-Filtering))
 * Metagenome Assembly (see [Assembly](https://github.com/signaturescience/metagenomics/wiki/4.-Assembly))
 * Multi-Sample Comparisons (see [Comparison](https://github.com/signaturescience/metagenomics/wiki/5.-Comparison))
-* Taxonomic Classification (finalization of this workflow is in progress)
+* Taxonomic Classification (see [Taxonomic Classification](https://github.com/signaturescience/metagenomics/wiki/6.-Taxonomic-Classification))
 
 ![](https://github.com/signaturescience/metagenomics/blob/master/workflows/Overview_Flowchart.png)
 
