@@ -1,6 +1,6 @@
 # Welcome  
 
-Welcome to the metagenomics wiki! This documentation describes the open source metagenomics workflows released in v1.0, which were tested to run offline on CentOS. Please feel free to run v1.0 as the latest tested release, and you can revisit this repository in March 2019 to check out the next release.
+Welcome to the metagenomics wiki! This documentation describes the workflows released in v1.0, which were tested to run offline on CentOS. Please feel free to run v1.0 as the latest tested release, and you can revisit this repository in March 2019 to check out the next release.
 
 The initial installation will create and activate your environment (see [Install](https://github.com/signaturescience/metagenomics/wiki/1.-Install)), and the offline setup will download all the files, databases, and biocontainers needed for operation on an air-gapped system (see [Offline Setup](https://github.com/signaturescience/metagenomics/wiki/2.-Offline-Setup)). The documentation for each of the workflows is available in the order they are intended to be run - read filtering, assembly, comparison, and taxonomic classification. Within each workflow wiki page, you will learn how to properly create custom configuration ("config") file(s) which will specify your data, parameters, and rules to run offline. It is important to note that without creating a config file for each workflow, snakemake will look to the "online" default config files and crash. Future releases will allow for online execution of the workflows, but this is not included in v1.0.
 
