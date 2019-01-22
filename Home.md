@@ -11,7 +11,8 @@ The workflows described in this documentation have been tested with a set of pai
 * `SRR606249_subset10_2_reads_fastqc.zip` (reverse PE illumina reads)<sup>1</sup>
 * `illumina-adapters.fa` (the adapter file)
 
-<sup>1</sup> These data sets represent a 10% subset of complete Shakya SRR606249 paired-end reads. For more information about the full dataset, please see the original publication: Shakya, M., C. Quince, J. H. Campbell, Z. K. Yang, C. W. Schadt and M. Podar (2013). "Comparative metagenomic and rRNA microbial diversity characterization using archaeal and bacterial synthetic communities." Environ Microbiol 15(6): 1882-1899.
+<sup>1</sup> These data sets represent a 10% subset of complete Shakya SRR606249 paired-end reads. For more information about the full dataset, please see the original publication: 
+* Shakya, M., C. Quince, J. H. Campbell, Z. K. Yang, C. W. Schadt and M. Podar (2013). "Comparative metagenomic and rRNA microbial diversity characterization using archaeal and bacterial synthetic communities." Environ Microbiol 15(6): 1882-1899.
 
 ## Workflows Tested in an Air-Gapped System: 
 * Read Filtering and Quality Trimming (see [Read Filtering](https://github.com/signaturescience/metagenomics/wiki/3.-Read-Filtering))
